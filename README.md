@@ -139,20 +139,10 @@ Whisper sizes and requirements: see the [official table](https://github.com/open
 
 ```text
 .
-├── notebooks/
-│   └── 03_Arabic_Transcribe.ipynb   # Colab notebook
-├── results/
-│   ├── medium.srt
-│   ├── large-v3.srt
-│   ├── online.srt
-│   └── metrics.md                   # WER / CER table
-├── presentation/
-│   └── whisper-arabic-evaluation.pdf
+├── 03_Arabic_Transcribe.ipynb   # Colab notebook
+├── whisper-arabic-evaluation.pdf
 └── README.md
 ```
-
-> Only add audio or transcripts you have the right to share.
-
 ---
 
 ## Roadmap
